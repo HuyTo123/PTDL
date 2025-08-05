@@ -1,0 +1,13 @@
+### Test key đã Active
+
+# Key của bạn từ screenshot
+@apiKey = 9e0a4b277747e0e3ed769fe883f239ca
+
+# Lấy dữ liệu cho TP.HCM (vĩ độ 10.82, kinh độ 106.62)
+GET http://api.openweathermap.org/data/2.5/air_pollution/forecast?lat=50&lon=50&appid=9e0a4b277747e0e3ed769fe883f239ca
+
+###
+POST http://localhost:7999/api/air-history/
+
+###
+DELETE http://127.0.0.1:7999/api/air-history/
